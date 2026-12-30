@@ -3,9 +3,9 @@
 class CliAdventureSheet < Formula
   desc "Terminal character sheets for fifth edition games"
   homepage "https://github.com/webstriiix/cli_adventure_sheet"
-  url "https://github.com/webstriiix/cli_adventure_sheet/releases/download/v0.13.0/cli_adventure_sheet-macos-universal.tar.gz"
-  version "0.13.0"
-  sha256 "24a733d4b13def367134fc47834ac94f4af9cf1c6637f63bd46dd952e91eb8c6"
+  url "https://github.com/webstriiix/cli_adventure_sheet/releases/download/v0.14.0/cli_adventure_sheet-macos-universal.tar.gz"
+  version "0.14.0"
+  sha256 "5c99181be613bae7b5b5cd63303ca566e0f4e4b52843011976e6ae4b37108c73"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
